@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@tailwind utilities;
+
+/*  Media Sizes  */
+@layer utilities {
+  @media (max-width: 1280px) {
+    .laptop-1280 {
+      @apply grid grid-cols-3 gap-4 ;
+    }
+  }
+
+  @media (max-width: 1020px) {
+    .tab-950 {
+      @apply grid grid-cols-2 mb-5;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .tab-768 {
+      @apply grid grid-cols-2 gap-2;
+    }
+  }
+
+  @media (max-width: 450px) {
+    .mobile-450 {
+      @apply grid grid-cols-1 mb-5 my-10;
+      
+    }
+  }
+
+  @media (max-width: 320px) {
+    .xs-320 {
+      @apply text-sm text-center;
+    }
+  }
+}
+
+
+/* Nav list  */
+/* @layer utilities{
+    .nav-list{
+        @apply  text-blue-700 hover:text-green-950 font-medium
+    }
+
+} */
